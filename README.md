@@ -1,2 +1,4 @@
 # ISC-S2
-xd
+glosario 
+
+aqui ya pones tu glosario :D
